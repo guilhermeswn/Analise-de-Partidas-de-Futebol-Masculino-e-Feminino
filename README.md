@@ -3,7 +3,6 @@ Segundo projeto final da disciplina Estatística Aplicada à Computação, os re
 
 Em seguida, o contexto e o relaório completo do projeto:
 
-Projeto 2: Análise de Partidas de Futebol Masculino e Feminino
 Você trabalha como estagiário de dados para o setor de jornalismo esportivo em um grande portal online,
 especializado em análises e reportagens de futebol. O departamento acompanha partidas internacionais
 de futebol masculino e feminino há anos e tem a sensação de que há mais gols nos jogos internacionais
