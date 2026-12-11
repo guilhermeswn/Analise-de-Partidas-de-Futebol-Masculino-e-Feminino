@@ -1,7 +1,7 @@
 # Analise-de-Partidas-de-Futebol-Masculino-e-Feminino
 Segundo projeto final da disciplina Estatística Aplicada à Computação, os relátorios estão escritos em jupyter notebook, contendo todos os códigos, resultados e análises realizadas no projeto.  
 
-Em seguida, o contexto e o relaório completo do projeto:
+Em seguida, o contexto e o relatório completo do projeto:
 
 Você trabalha como estagiário de dados para o setor de jornalismo esportivo em um grande portal online,
 especializado em análises e reportagens de futebol. O departamento acompanha partidas internacionais
